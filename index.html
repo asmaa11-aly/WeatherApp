@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Weather App</title>
+ <link rel="icon" href="images/cloudy.png">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ <link rel="stylesheet" href="css/bootstrap.min.css"/>
+ <link rel="stylesheet" href="css/all.css"/>
+ <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+ <div class="weather-container d-flex justify-content-center align-items-center vh-100">
+   <div class="weather-box text-white text-center p-4 rounded">
+ <div>
+   <input type="text" class="form-control search-input" placeholder="Search Location..." />
+    <button class="btn search m-2 search-btn">Search</button> </div>
+
+ <div class="main-weather"> <p class="date-text">17:39 - Thursday April, 2025</p>
+ <h2 class="city">Assiut</h2>
+ <h4 class="desc">Partly Cloudy</h4> <h1 class="temp">31°</h1>
+ </div>
+
+ <div class="row mt-3">
+ <div class="col-md-4 col-sm-12">Cloudy<br>
+<div class="cloudy">25%</div>
+ <i class="fas fa-cloud"></i>
+ </div>
+ <div class="col-md-4 col-sm-12">Humidity<br>
+ <div class="humidity">50%</div>
+ <i class="fas fa-tint"></i>
+ </div>
+ <div class="col-md-4 col-sm-12">Wind<br>
+<div class="wind">Kph</div>
+<i class="fas fa-wind"></i>
+ </div>
+ </div>
+
+ 
+<div class="row mt-4 forecast-container"></div>
+ </div>
+ </div>
+
+<script src="index.js"></script>
+</body>
+</html>
